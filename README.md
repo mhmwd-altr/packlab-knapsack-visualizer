@@ -6,8 +6,8 @@ An interactive educational web application demonstrating the **0/1 Knapsack Prob
 
 ## Live Demo
 
-- **Repository:** https://github.com/mhmwd-altr/packlab-knapsack-visualizer
-- **Live Demo:** *Deployment in progress — URL will be updated immediately upon Vercel verification.*
+- **Live Demo (Vercel Production):** https://packlab-knapsack-visualizer.vercel.app
+- **GitHub Repository:** https://github.com/mhmwd-altr/packlab-knapsack-visualizer
 
 ---
 
